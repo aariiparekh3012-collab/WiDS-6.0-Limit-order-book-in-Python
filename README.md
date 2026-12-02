@@ -2,7 +2,7 @@
 
 You will write the matching engine of a small exchange in Python, check it
 against golden traces under the independent educational specification, then benchmark it
-and use its order flow to look for a signal. The curriculum, specification and completion criteria are available in `docs/`.
+and use its order flow to look for a signal. The specification, design guide and completion criteria are available in `docs/`.
 
 | Week | Theme | You do | Grader |
 |---|---|---|---|
@@ -11,13 +11,13 @@ and use its order flow to look for a signal. The curriculum, specification and c
 | 3 | Speed | choose Basic measurement or Intermediate profiling and one optimisation; optional Cancel Newest challenge | `python bench.py`, optional `python grade.py --tier 3` |
 | 4 | Research | study whether order-book imbalance predicts short-term price moves; notebook and concise project summary | `python -m research.check_replay` (engine check only), your mentor reads the rest |
 
-Four weeks, 6–8 hours/week, 4–6 mentees, individual projects throughout. A 10-minute screening quiz assesses basic Python and reasoning; no finance or ML prerequisites. Python 3.10+ standard library for the engine; NumPy, pandas, Matplotlib and scikit-learn for Week 4.
+Four weeks, 6–8 hours/week, 5–8 mentees, individual projects throughout. Basic Python is the only prerequisite; no finance or ML background needed. Python 3.10+ standard library for the engine; NumPy, pandas, Matplotlib and scikit-learn for Week 4.
 
 ## Learning resources
 
 [WiDS 6.0 project hub](https://tinyurl.com/WiDS-2026) contains the four weekly learning guides, curriculum and assignment resources.
 
-Start with the [weekly resource index](docs/RESOURCES.md), [matching specification](docs/SPECIFICATION.md) and [completion criteria](docs/RUBRIC.md).
+Start with the [matching specification](docs/SPECIFICATION.md), [design guide](docs/DESIGN.md) and [completion criteria](docs/RUBRIC.md).
 
 ## Start here
 
@@ -68,7 +68,7 @@ tests/             small unit tests you can run while you work
 research/          Week 4 kit: simulator, recorder, features, engine check
 notebooks/         Week 4 analysis notebook template
 assignments/       what to hand in each week
-templates/         design notes, benchmark CSV and report formats
+templates/         design notes and report formats
 ```
 
 ## The rules
@@ -132,4 +132,4 @@ Basic: repeat measurements and explain results. Intermediate: also profile, anal
 
 The starter itself checks fixture integrity and expected TODO behavior. In your own repository, automatic grading defaults to Week 1 (Tier 1 only). In Settings → Secrets and variables → Actions → Variables, set repository variable `WIDS_MILESTONE` to `2` once ready for Week 2, or `3` to additionally run optional STP. You can also select a milestone using the manual Actions workflow. Tier 2 includes both mandatory tiers; optional Tier 3 failures do not fail the workflow. Local grader commands still select individual tiers, not cumulative tiers.
 
-See [active trace inventory](traces/README.md). The nine active fixtures are unchanged; retired C++-compatibility fixtures remain available in repository history.
+The active fixtures are listed in `traces/manifest.json`. The nine active fixtures are unchanged; retired C++-compatibility fixtures remain available in repository history.
