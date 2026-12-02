@@ -2,7 +2,7 @@
 
 Build an educational matching engine, measure its performance and investigate short-term price predictability in simulated markets.
 
-Four weeks, 6–8 hours/week, 4–6 participants subject to club allocation. Individual implementations and research throughout. Guided hybrid format with weekly teaching, doubt-clearing and feedback.
+Four weeks, 6–8 hours/week, 5–8 participants subject to club allocation. Individual implementations and research throughout. Guided hybrid format with weekly teaching, doubt-clearing and feedback.
 
 ## Weekly flow
 | Week | Work | Checkpoint |
@@ -16,7 +16,7 @@ Four weeks, 6–8 hours/week, 4–6 participants subject to club allocation. Ind
 The educational specification is independent of the C++ inspiration. Participants choose their own internal data structures. Cancel Newest STP is optional; advanced ML models are optional. Both benchmark tracks are equally valid.
 
 ## Selection
-10-minute screening quiz covering basic Python, simple problem-solving, data structures and motivation. No finance or ML prerequisites.
+Applications are open. Basic Python is the only prerequisite; no finance or ML background needed.
 
 ## Deliverables
 Individual repository, source, design notes, tests, benchmark results and explanation, reproducible research notebook, and a concise project report or detailed README. See assignments/ and [completion criteria](RUBRIC.md).

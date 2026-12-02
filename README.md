@@ -11,7 +11,7 @@ and use its order flow to look for a signal. The curriculum, specification and c
 | 3 | Speed | choose Basic measurement or Intermediate profiling and one optimisation; optional Cancel Newest challenge | `python bench.py`, optional `python grade.py --tier 3` |
 | 4 | Research | study whether order-book imbalance predicts short-term price moves; notebook and concise project summary | `python -m research.check_replay` (engine check only), your mentor reads the rest |
 
-Four weeks, 6–8 hours/week, 4–6 mentees, individual projects throughout. A 10-minute screening quiz assesses basic Python and reasoning; no finance or ML prerequisites. Python 3.10+ standard library for the engine; NumPy, pandas, Matplotlib and scikit-learn for Week 4.
+Four weeks, 6–8 hours/week, 5–8 mentees, individual projects throughout. Basic Python is the only prerequisite; no finance or ML background needed. Python 3.10+ standard library for the engine; NumPy, pandas, Matplotlib and scikit-learn for Week 4.
 
 ## Learning resources
 
