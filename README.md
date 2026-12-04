@@ -1,4 +1,4 @@
-# Limit Order Book in Python (WiDS 6.0, IIT Bombay Analytics Club)
+# Limit Order Book in Python (WiDS 6.0)
 
 You will write the matching engine of a small exchange in Python, check it
 against golden traces under the independent educational specification, then benchmark it
