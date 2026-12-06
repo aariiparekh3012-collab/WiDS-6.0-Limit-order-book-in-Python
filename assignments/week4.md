@@ -19,10 +19,15 @@ Individual assignment. The Week 4 kit in `research/` has an agent-based simulato
 A null result is fine. Predicting well on synthetic data does not show a real trading edge.
 
 **Kit commands**
+
+Start after all seven mandatory traces pass. Run these commands from the repository root. The tape generator creates control and signal tapes for seeds 1–3; repeat recording for each tape used in the notebook. [Open the notebook template](../notebooks/analysis_template.ipynb).
 ```bash
-pip install -r requirements-research.txt
+python -m pip install -r requirements-research.txt
 python -m research.make_tapes
 python -m research.check_replay          # must say PASSED before you trust your results
+python -m research.record data/tapes/signal_s1.csv --out data/signal_s1_states.csv
 python -m unittest research.test_features -v
 ```
 `check_replay` is the automated engine correctness gate on new data; the feature unit tests are implementation self-checks. Research quality, model evaluation and interpretation are reviewed with your mentor.
+
+[Course home](../README.md) · [Previous week](week3.md) · [Report template](../templates/report.md)
