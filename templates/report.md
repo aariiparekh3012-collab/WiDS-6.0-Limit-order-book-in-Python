@@ -1,7 +1,7 @@
 # Project summary
 
 Participant:  
-Repository:
+Project folder or repository:
 
 Use this template as a concise report or as sections in your README. No prescribed page count.
 

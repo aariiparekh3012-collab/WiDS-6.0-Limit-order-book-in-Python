@@ -1,6 +1,6 @@
 # Design notes
 
-Name:  GitHub:  Week:
+Name:  Week:
 
 ## Data structures
 - Price levels (how each side is stored and sorted):
