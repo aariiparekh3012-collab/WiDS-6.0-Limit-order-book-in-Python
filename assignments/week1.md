@@ -6,7 +6,7 @@
 
 **Hand in**
 - `lob/book.py` passing all Tier 1 traces: `python grade.py --tier 1` shows 3/3 (`t1_basic`, `t1_fuzz_s1`, `t1_fuzz_s2`).
-- Your commit history (commit as you go, not once at the end).
+- Your work history: Git commits if you use Git, otherwise dated copies of your folder (not one copy at the end).
 - Your grader output pasted into your submission.
 - `templates/design.md` filled in with your answers to four questions:
   1. Why did you choose your price-ordering structure?
