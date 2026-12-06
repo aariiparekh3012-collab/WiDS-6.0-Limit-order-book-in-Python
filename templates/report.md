@@ -1,8 +1,7 @@
 # Project summary
 
 Participant:  
-Repository:  
-Benchmark track:
+Repository:
 
 Use this template as a concise report or as sections in your README. No prescribed page count.
 
@@ -10,7 +9,7 @@ Use this template as a concise report or as sections in your README. No prescrib
 Architecture, data structures, mandatory trace results and independent tests.
 
 ## Benchmarking
-Workload, environment, repeated measurements, interpretation; profiling and before/after comparison if Intermediate.
+Workload, environment, repeated measurements, interpretation; profiling and before/after comparison if you did the stretch.
 
 ## Quantitative research
 Dataset configuration, features, target, baselines, logistic regression, chronological split, results and limitations. Link to the reproducible notebook.

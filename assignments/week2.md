@@ -4,9 +4,9 @@
 
 **Goal:** add IOC, FOK and passive modify without breaking Week 1.
 
-**Hand in**
+**Core (everyone)**
 - `python grade.py --tier 1` and `python grade.py --tier 2` both green: 7/7 mandatory traces.
-- `tests/test_edge_cases.py` with **five tests you wrote yourself**. Pick from this list or find your own:
+- `tests/test_edge_cases.py` with **two tests you wrote yourself**. Pick from this list or find your own:
 
 | Edge case | Expected result |
 |---|---|
@@ -19,7 +19,10 @@
 | Modify, same price | moves to the back of the queue |
 | Modify, crossing price | passive: no matching |
 
+
+**Stretch (optional)**
+- Three more edge-case tests, for five in total.
 - An updated `templates/design.md`: how did IOC, FOK and modify change your design?
 
-**Acceptance:** 7/7 mandatory traces, five edge tests that pass, updated design explanation.
+**Acceptance:** 7/7 mandatory traces and two edge tests that pass.
 Modify being passive and losing queue priority are choices of this project's contract, not rules of every exchange.

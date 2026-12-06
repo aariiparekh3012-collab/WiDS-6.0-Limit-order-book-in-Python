@@ -8,7 +8,7 @@ and use its order flow to look for a signal. The specification, design guide and
 |---|---|---|---|
 | 1 | Core book | limit and market orders, FIFO, cancel, top of book, depth | `python grade.py --tier 1` |
 | 2 | Order types | IOC, FOK, modify | `python grade.py --tier 2` |
-| 3 | Speed | choose Basic measurement or Intermediate profiling and one optimisation; optional Cancel Newest challenge | `python bench.py`, optional `python grade.py --tier 3` |
+| 3 | Speed | benchmark at three sizes; stretch: profiling and one optimisation; optional Cancel Newest challenge | `python bench.py`, optional `python grade.py --tier 3` |
 | 4 | Research | study whether order-book imbalance predicts short-term price moves; notebook and concise project summary | `python -m research.check_replay` (engine check only), your mentor reads the rest |
 
 Four weeks, 6–8 hours/week, 5–8 mentees, individual projects throughout. Basic Python is the only prerequisite; no finance or ML background needed. Python 3.10+ standard library for the engine; NumPy, pandas, Matplotlib and scikit-learn for Week 4.
@@ -118,7 +118,7 @@ python bench.py                  # 100k commands
 python bench.py --n 200000
 ```
 
-Basic: repeat measurements and explain results. Intermediate: also profile, analyse complexity and try one optimisation. No minimum speed target.
+Core: three runs per size, median in a small table, short explanation. Stretch: five runs with a CSV, profiling, and one optimisation. No minimum speed target.
 
 ## Rules of the road
 
