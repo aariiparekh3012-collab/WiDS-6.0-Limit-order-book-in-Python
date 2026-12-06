@@ -8,3 +8,5 @@ Run python bench.py --n 10000, --n 100000 and --n 200000, five repetitions each 
 Complete Basic, also use python -m cProfile -s cumtime bench.py --n 50000, analyse submit/cancel/top/depth complexity, try one optimisation, repeat benchmark and report before/after (speedup = optimised/baseline). A negative result is acceptable. Memory profiling or equivalent-workload C++ comparison optional.
 
 Both: retain 7/7 mandatory traces. No absolute throughput target. Optional Cancel Newest only: python grade.py --tier 3.
+
+[Course home](../README.md) · [Previous week](week2.md) · [Next week](week4.md) · [Matching specification](../docs/SPECIFICATION.md)
