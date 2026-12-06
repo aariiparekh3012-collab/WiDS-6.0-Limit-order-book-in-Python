@@ -16,3 +16,5 @@
 
 **Acceptance:** 3/3 Tier 1 traces. Prices are integer ticks and quantities whole units. No floats.
 Do not edit `lob/events.py`, `lob/types.py`, `lob/exchange.py`, `lob/cli.py`, `grade.py` or `traces/`.
+
+[Course home](../README.md) · [Next week](week2.md) · [Matching specification](../docs/SPECIFICATION.md)
