@@ -23,3 +23,5 @@
 
 **Acceptance:** 7/7 mandatory traces, five edge tests that pass, updated design explanation.
 Modify being passive and losing queue priority are choices of this project's contract, not rules of every exchange.
+
+[Course home](../README.md) · [Previous week](week1.md) · [Next week](week3.md) · [Matching specification](../docs/SPECIFICATION.md)
